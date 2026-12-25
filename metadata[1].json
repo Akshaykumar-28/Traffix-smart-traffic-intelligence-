@@ -1,0 +1,6 @@
+{
+  "name": "Traffix — Smart Traffic Intelligence",
+  "description": "AI-powered smart traffic safety command center for violation detection, near-miss TTC/PET analysis, junction Danger Fingerprints, and 15-minute traffic-conflict risk forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
