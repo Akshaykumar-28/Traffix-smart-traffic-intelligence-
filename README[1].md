@@ -51,5 +51,5 @@ npx tsx server.ts
 ## Tech Stack
 
 - **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Recharts, Leaflet, Lucide Icons, Sonner
-- **Backend**: Node.js, Express, `@google/genai` (server-side Interactions API), `archiver` (project ZIP download)
+- **Backend**: Node.js, Express
 - **Persistence**: Local JSON datastore (`data/traffix_store.json`), auto-seeded with clearly labeled demonstration data on first launch.
